@@ -6,5 +6,60 @@
     "command": "python tools/run_host_tests.py"
   },
   "official_runs": {},
-  "suites": {}
+  "suites": {
+    "smoke:ascend": {
+      "schema_version": 1,
+      "backend": "jittor",
+      "device": "ascend",
+      "hardware": "Ascend 910B3",
+      "hardware_source": "probe",
+      "hardware_probe": "+------------------------------------------------------------------------------------------------+\n| npu-smi 25.5.1                   Version: 25.5.1                                               |\n+---------------------------+---------------+----------------------------------------------------+\n| NPU   Name                | Health        | Power(W)    Temp(C)           Hugepages-Usage(page)|\n| Chip                      | Bus-Id        | AICore(%)   Memory-Usage(MB)  HBM-Usage(MB)        |\n+===========================+===============+====================================================+\n| 0     910B3               | OK            | 127.9       39                0    / 0             |\n| 0                         | 0000:C1:00.0  | 16          0    / 0          20955/ 65536         |\n+===========================+===============+====================================================+\n| 1     910B3               | OK            | 89.7        36                0    / 0             |\n| 0                         | 0000:C2:00.0  | 0           0    / 0          57279/ 65536         |\n+===========================+===============+====================================================+\n| 2     910B3               | OK            | 88.6        38                0    / 0             |\n| 0                         | 0000:81:00.0  | 0           0    / 0          3470 / 65536         |\n+===========================+===============+====================================================+\n| 3     910B3               | OK            | 95.1        36                0    / 0             |\n| 0                         | 0000:82:00.0  | 0           0    / 0          3463 / 65536         |\n+===========================+===============+====================================================+\n| 4     910B3               | OK            | 95.2        43                0    / 0             |\n| 0                         | 0000:01:00.0  | 0           0    / 0          60594/ 65536         |\n+===========================+===============+====================================================+\n| 5     910B3               | OK            | 96.4        41                0    / 0             |\n| 0                         | 0000:02:00.0  | 0           0    / 0          3755 / 65536         |\n+===========================+===============+====================================================+\n| 6     910B3               | OK            | 91.2        44                0    / 0             |\n| 0                         | 0000:41:00.0  | 0           0    / 0          3431 / 65536         |\n+===========================+===============+====================================================+\n| 7     910B3               | OK            | 93.3        43                0    / 0             |\n| 0                         | 0000:42:00.0  | 0           0    / 0          60585/ 65536         |\n+===========================+===============+====================================================+\n+---------------------------+---------------+----------------------------------------------------+\n| NPU     Chip              | Process id    | Process name             | Process memory(MB)      |\n+===========================+===============+====================================================+\n| 0       0                 | 2795059       | python                   | 17538                   |\n+===========================+===============+====================================================+\n| 1       0                 | 177980        | VLLMEngineCor            | 53761                   |\n+===========================+===============+====================================================+\n| No running processes found in NPU 2                                                            |\n+===========================+===============+====================================================+\n| No running processes found in NPU 3                                                            |\n+===========================+===========",
+      "framework_commit": "c5af1af9581669669cc2dce5965cd7367d486274",
+      "framework_repository": "https://github.com/uyzhang/jittor",
+      "integration_branch": "task/compat-ascend-2.0.2",
+      "suite": "smoke",
+      "suites": {
+        "smoke": [
+          "test/registered/utils/test_type_based_dispatcher.py",
+          "test/registered/utils/test_log_utils.py"
+        ]
+      },
+      "command": [
+        "/beegfs/home/yizhang/projects/jittor-lab/_state/minimax-h3/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml",
+        "/beegfs/home/yizhang/projects/jittor-lab/_state/minimax-h3/eco-evidence/jittor-sglang-smoke.json.junit.xml",
+        "test/registered/utils/test_type_based_dispatcher.py",
+        "test/registered/utils/test_log_utils.py"
+      ],
+      "exit_code": 0,
+      "nodes": [
+        "registered.utils.test_type_based_dispatcher.TestTypeBasedDispatcher::test_exact_type_then_first_registered_base",
+        "registered.utils.test_type_based_dispatcher.TestTypeBasedDispatcher::test_iadd_keeps_existing_handlers",
+        "registered.utils.test_type_based_dispatcher.TestTypeBasedDispatcher::test_unknown_type_raises_until_fallback_is_set",
+        "registered.utils.test_log_utils.TestLogUtils::test_file",
+        "registered.utils.test_log_utils.TestLogUtils::test_multiple_targets",
+        "registered.utils.test_log_utils.TestLogUtils::test_stdout"
+      ],
+      "failed_nodes": [],
+      "skipped_nodes": [],
+      "upstream_commit": "160adb6db98d1820256d8df8964f040704f0d21b",
+      "upstream_version": "v0.5.23",
+      "versions": {
+        "jittor": "2.0.2",
+        "jittor-compat": "2.0.2",
+        "sglang": "0.5.23"
+      },
+      "recorded_at": "2026-11-18T21:17:16.772523+00:00",
+      "collected": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "errors": 0
+    }
+  }
 }

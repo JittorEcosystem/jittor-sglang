@@ -17,7 +17,11 @@ Recorded host: 10 passed, 0 skipped (`python tools/run_host_tests.py`). Pins, th
 | CPU | Unverified |
 | NVIDIA / CUDA | Unverified |
 | AMD / ROCm | Unverified |
-| Ascend | Unverified |
+| Ascend | Verified |
+
+**Official suites / Ascend**
+
+- `smoke`: 6 collected, 6 passed, 0 failed, 0 skipped; hardware Ascend 910B3 (probe); commit `160adb6db98d`
 
 <a id="chat-template"></a>
 
@@ -27,10 +31,10 @@ Upstream example: [`examples/chat_template`](https://github.com/sgl-project/sgla
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="checkpoint-engine"></a>
 
@@ -40,10 +44,10 @@ Upstream example: [`examples/checkpoint_engine`](https://github.com/sgl-project/
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="frontend-language"></a>
 
@@ -53,10 +57,10 @@ Upstream example: [`examples/frontend_language`](https://github.com/sgl-project/
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="monitoring"></a>
 
@@ -66,10 +70,10 @@ Upstream example: [`examples/monitoring`](https://github.com/sgl-project/sglang/
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="profiler"></a>
 
@@ -79,10 +83,10 @@ Upstream example: [`examples/profiler`](https://github.com/sgl-project/sglang/tr
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="runtime"></a>
 
@@ -92,10 +96,10 @@ Upstream example: [`examples/runtime`](https://github.com/sgl-project/sglang/tre
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="sagemaker"></a>
 
@@ -105,10 +109,10 @@ Upstream example: [`examples/sagemaker`](https://github.com/sgl-project/sglang/t
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="usage"></a>
 
@@ -118,10 +122,10 @@ Upstream example: [`examples/usage`](https://github.com/sgl-project/sglang/tree/
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
 <a id="watermark"></a>
 
@@ -131,7 +135,7 @@ Upstream example: [`examples/watermark`](https://github.com/sgl-project/sglang/t
 
 | Device | Result | Uncovered |
 | --- | --- | --- |
-| CPU | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
-| NVIDIA / CUDA | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
-| Ascend | Blocked | Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint |
+| Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
