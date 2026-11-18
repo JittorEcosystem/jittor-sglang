@@ -23,10 +23,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -36,7 +44,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -50,10 +62,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -63,7 +83,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -77,10 +101,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -90,7 +122,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -104,10 +140,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -117,7 +161,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -131,10 +179,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -144,7 +200,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -158,10 +218,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -171,7 +239,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -185,10 +257,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -198,7 +278,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -212,10 +296,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -225,7 +317,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     },
@@ -239,10 +335,18 @@
       "official_paths": [],
       "backends": {
         "cpu": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -252,7 +356,11 @@
           }
         },
         "ascend": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
+            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+          }
         }
       }
     }

@@ -27,10 +27,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="checkpoint-engine"></a>
 
@@ -40,10 +40,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="frontend-language"></a>
 
@@ -53,10 +53,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="monitoring"></a>
 
@@ -66,10 +66,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="profiler"></a>
 
@@ -79,10 +79,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="runtime"></a>
 
@@ -92,10 +92,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="sagemaker"></a>
 
@@ -105,10 +105,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="usage"></a>
 
@@ -118,10 +118,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 
 <a id="watermark"></a>
 
@@ -131,7 +131,7 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| CPU | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
+| NVIDIA / CUDA | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 未验证 | 全部配置未验证 |
+| Ascend | 阻塞 | sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供 |
