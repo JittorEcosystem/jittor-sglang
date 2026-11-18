@@ -1,10 +1,38 @@
 {
-  "examples/runtime/lora.py": {
-    "zh": "LoRA 推理",
-    "en": "LoRA inference"
+  "examples/chat_template": {
+    "zh": "对话模板",
+    "en": "Chat template"
   },
-  "examples/runtime/multimodal_embedding.py": {
-    "zh": "多模态嵌入",
-    "en": "Multimodal embeddings"
+  "examples/checkpoint_engine": {
+    "zh": "检查点引擎",
+    "en": "Checkpoint engine"
+  },
+  "examples/frontend_language": {
+    "zh": "前端 DSL",
+    "en": "Frontend language"
+  },
+  "examples/monitoring": {
+    "zh": "监控",
+    "en": "Monitoring"
+  },
+  "examples/profiler": {
+    "zh": "性能分析",
+    "en": "Profiler"
+  },
+  "examples/runtime": {
+    "zh": "运行时",
+    "en": "Runtime"
+  },
+  "examples/sagemaker": {
+    "zh": "SageMaker",
+    "en": "SageMaker"
+  },
+  "examples/usage": {
+    "zh": "量化与用量",
+    "en": "Quantisation and usage"
+  },
+  "examples/watermark": {
+    "zh": "水印",
+    "en": "Watermark"
   }
 }
