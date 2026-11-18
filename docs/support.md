@@ -6,7 +6,7 @@
 
 | 任务 | CPU | NVIDIA / CUDA | AMD / ROCm | Ascend |
 | --- | --- | --- | --- | --- |
-| [单测](testing.md) | 未验证 | 未验证 | 未验证 | 未验证 |
+| [单测](testing.md) | 未验证 | 未验证 | 未验证 | 已验证 |
 | [对话模板](https://github.com/sgl-project/sglang/tree/160adb6db98d1820256d8df8964f040704f0d21b/examples/chat_template) | 阻塞 | 阻塞 | 不适用 | 阻塞 |
 | [检查点引擎](https://github.com/sgl-project/sglang/tree/160adb6db98d1820256d8df8964f040704f0d21b/examples/checkpoint_engine) | 阻塞 | 阻塞 | 不适用 | 阻塞 |
 | [前端 DSL](https://github.com/sgl-project/sglang/tree/160adb6db98d1820256d8df8964f040704f0d21b/examples/frontend_language) | 阻塞 | 阻塞 | 不适用 | 阻塞 |

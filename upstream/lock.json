@@ -20,7 +20,9 @@
   "files": {
     "test/pytest.ini": "13e96ff0b05c59bfb7e3ec0f5da7cc84defad4f99c12d4f81397b1a09bcafae9",
     "test/registered/core/test_srt_engine.py": "1d462ed038e67634fe8a3484227cbf60c2d84259c8f53b92e9d85634d6843127",
-    "test/registered/lora/test_lora_qwen3.py": "98f68bee2e7356aca3d12644c4b7f6e5b9553f35dcee2da14348a8755d4ce304"
+    "test/registered/lora/test_lora_qwen3.py": "98f68bee2e7356aca3d12644c4b7f6e5b9553f35dcee2da14348a8755d4ce304",
+    "test/registered/utils/test_type_based_dispatcher.py": "6510866286e9f62230639ba2162a4a8811aa4b4b440b3f06d55989f5a74d3cce",
+    "test/registered/utils/test_log_utils.py": "f8a89fc88139bcb94df2db05512c1a3b1cee040f31db270b0814377f79dfd3ad"
   },
   "snapshot_root": "upstream/snapshot",
   "license": {

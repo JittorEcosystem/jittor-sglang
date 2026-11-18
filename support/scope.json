@@ -25,15 +25,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -46,8 +46,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -64,15 +64,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -85,8 +85,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -103,15 +103,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -124,8 +124,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -142,15 +142,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -163,8 +163,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -181,15 +181,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -202,8 +202,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -220,15 +220,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -241,8 +241,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -259,15 +259,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -280,8 +280,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -298,15 +298,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -319,8 +319,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }
@@ -337,15 +337,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         },
         "rocm": {
@@ -358,8 +358,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
-            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
+            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
+            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
           }
         }
       }

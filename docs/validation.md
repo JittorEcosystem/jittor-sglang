@@ -17,7 +17,11 @@
 | CPU | 未验证 |
 | NVIDIA / CUDA | 未验证 |
 | AMD / ROCm | 未验证 |
-| Ascend | 未验证 |
+| Ascend | 已验证 |
+
+**官方套件 / Ascend**
+
+- `smoke`：采集 6、通过 6、失败 0、跳过 0；硬件 Ascend 910B3 (probe)；commit `160adb6db98d`
 
 <a id="chat-template"></a>
 
@@ -27,10 +31,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="checkpoint-engine"></a>
 
@@ -40,10 +44,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="frontend-language"></a>
 
@@ -53,10 +57,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="monitoring"></a>
 
@@ -66,10 +70,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="profiler"></a>
 
@@ -79,10 +83,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="runtime"></a>
 
@@ -92,10 +96,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="sagemaker"></a>
 
@@ -105,10 +109,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="usage"></a>
 
@@ -118,10 +122,10 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
 <a id="watermark"></a>
 
@@ -131,7 +135,7 @@
 
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
-| CPU | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
-| NVIDIA / CUDA | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
-| Ascend | 阻塞 | 运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint |
+| Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
