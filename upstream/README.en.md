@@ -1,0 +1,11 @@
+# Upstream source
+
+- Repository: https://github.com/sgl-project/sglang
+- Version: v0.5.23
+- Commit: `160adb6db98d1820256d8df8964f040704f0d21b`
+
+No upstream snapshot is vendored in this repository: the official source, tests and
+weights are fetched from upstream at the commit above. `upstream/lock.json` is the
+machine-readable copy of that declaration; `support/upstream-suites.json` records the
+runnable test selection (currently empty — no run has been registered). The source
+check runs in `tools/upstream_inventory.py` and in the host contracts.
