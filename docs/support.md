@@ -7,4 +7,5 @@
 | 任务 | CPU | NVIDIA / CUDA | AMD / ROCm | Ascend |
 | --- | --- | --- | --- | --- |
 | [单测](testing.md) | 已验证 | 未验证 | 未验证 | 未验证 |
-| [SGLang runtime 与 KV cache](../examples/srt.py) | 未验证 | 未验证 | 不适用 | 未验证 |
+| [LoRA 推理](https://github.com/sgl-project/sglang/blob/160adb6db98d1820256d8df8964f040704f0d21b/examples/runtime/lora.py) | 未验证 | 未验证 | 不适用 | 未验证 |
+| [多模态嵌入](https://github.com/sgl-project/sglang/blob/160adb6db98d1820256d8df8964f040704f0d21b/examples/runtime/multimodal_embedding.py) | 未验证 | 未验证 | 不适用 | 未验证 |

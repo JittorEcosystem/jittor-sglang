@@ -4,19 +4,48 @@
   "in_scope": [
     "the pinned sglang checkout (160adb6db98d1820256d8df8964f040704f0d21b)",
     "A second serving runtime beside vLLM; paged attention and the KV cache stress the compat layer's scheduling and memory paths",
+    "the official upstream examples at that commit",
     "the declared support boundary and validation state"
   ],
   "out_of_scope": [
-    "modifying the upstream checkout",
+    "modifying or copying the upstream checkout",
     "device support claims without a recorded run",
     "ROCm"
   ],
   "cases": [
     {
-      "id": "srt",
+      "id": "lora",
+      "example": "examples/runtime/lora.py",
       "title": {
-        "zh": "SGLang runtime 与 KV cache",
-        "en": "SGLang runtime and KV cache"
+        "zh": "LoRA 推理",
+        "en": "LoRA inference"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "multimodal-embedding",
+      "example": "examples/runtime/multimodal_embedding.py",
+      "title": {
+        "zh": "多模态嵌入",
+        "en": "Multimodal embeddings"
       },
       "official_paths": [],
       "backends": {

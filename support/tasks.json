@@ -1,6 +1,10 @@
 {
-  "examples/srt.py": {
-    "zh": "SGLang runtime 与 KV cache",
-    "en": "SGLang runtime and KV cache"
+  "examples/runtime/lora.py": {
+    "zh": "LoRA 推理",
+    "en": "LoRA inference"
+  },
+  "examples/runtime/multimodal_embedding.py": {
+    "zh": "多模态嵌入",
+    "en": "Multimodal embeddings"
   }
 }

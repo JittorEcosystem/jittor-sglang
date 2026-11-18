@@ -5,5 +5,9 @@
   "version": "v0.5.23",
   "commit": "160adb6db98d1820256d8df8964f040704f0d21b",
   "snapshot": false,
-  "interpretation": "The official source, tests and weights are fetched from upstream at this commit; no snapshot is vendored."
+  "examples": {
+    "examples/runtime/lora.py": "file",
+    "examples/runtime/multimodal_embedding.py": "file"
+  },
+  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit; no snapshot and no example code is vendored. Each entry under examples is an upstream path and its kind (dir or file), recorded from the GitHub contents API at this commit."
 }
