@@ -4,10 +4,29 @@
   "repository": "https://github.com/sgl-project/sglang",
   "version": "v0.5.23",
   "commit": "160adb6db98d1820256d8df8964f040704f0d21b",
-  "snapshot": false,
+  "snapshot": "selected-tests",
   "examples": {
     "examples/runtime/lora.py": "file",
     "examples/runtime/multimodal_embedding.py": "file"
   },
-  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit; no snapshot and no example code is vendored. Each entry under examples is an upstream path and its kind (dir or file), recorded from the GitHub contents API at this commit."
+  "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit. This repository vendors no package code and no examples; upstream/snapshot/ keeps only the selected official tests and the licence, each with its SHA-256 in files.",
+  "files": {
+    "test/pytest.ini": "13e96ff0b05c59bfb7e3ec0f5da7cc84defad4f99c12d4f81397b1a09bcafae9",
+    "test/registered/core/test_srt_engine.py": "1d462ed038e67634fe8a3484227cbf60c2d84259c8f53b92e9d85634d6843127",
+    "test/registered/lora/test_lora_qwen3.py": "98f68bee2e7356aca3d12644c4b7f6e5b9553f35dcee2da14348a8755d4ce304"
+  },
+  "snapshot_root": "upstream/snapshot",
+  "license": {
+    "path": "LICENSE",
+    "source": "LICENSE",
+    "sha256": "1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747"
+  },
+  "test_suites": {
+    "smoke": [
+      "test/registered/core/test_srt_engine.py"
+    ],
+    "lora": [
+      "test/registered/lora/test_lora_qwen3.py"
+    ]
+  }
 }
