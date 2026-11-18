@@ -25,15 +25,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -46,8 +46,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -64,15 +64,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -85,8 +85,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -103,15 +103,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -124,8 +124,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -142,15 +142,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -163,8 +163,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -181,15 +181,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -202,8 +202,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -220,15 +220,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -241,8 +241,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -259,15 +259,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -280,8 +280,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -298,15 +298,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -319,8 +319,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
@@ -337,15 +337,15 @@
         "cpu": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         },
         "rocm": {
@@ -358,8 +358,8 @@
         "ascend": {
           "status": "blocked",
           "scope": {
-            "zh": "sglang v0.5.23 的运行时依赖（首个缺失为 orjson）未安装，引擎还需要本地 checkpoint 才能启动；本环境无法提供",
-            "en": "sglang v0.5.23's runtime dependencies are not installed (the first missing one is orjson) and the engine needs a local checkpoint; neither is available here"
+            "zh": "运行时依赖未安装（首个缺失为 orjson），且 sglang.srt.utils 在包导入时就会拉入整套运行时；引擎用例还需要本地 checkpoint",
+            "en": "Runtime dependencies are not installed (the first missing one is orjson) and sglang.srt.utils pulls the whole runtime at package import; the engine tests also need a local checkpoint"
           }
         }
       }
