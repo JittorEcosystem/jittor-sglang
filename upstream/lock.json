@@ -6,8 +6,15 @@
   "commit": "160adb6db98d1820256d8df8964f040704f0d21b",
   "snapshot": "selected-tests",
   "examples": {
-    "examples/runtime/lora.py": "file",
-    "examples/runtime/multimodal_embedding.py": "file"
+    "examples/chat_template": "dir",
+    "examples/checkpoint_engine": "dir",
+    "examples/frontend_language": "dir",
+    "examples/monitoring": "dir",
+    "examples/profiler": "dir",
+    "examples/runtime": "dir",
+    "examples/sagemaker": "dir",
+    "examples/usage": "dir",
+    "examples/watermark": "dir"
   },
   "interpretation": "The official source, examples, tests and weights are fetched from upstream at this commit. This repository vendors no package code and no examples; upstream/snapshot/ keeps only the selected official tests and the licence, each with its SHA-256 in files.",
   "files": {

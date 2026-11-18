@@ -14,11 +14,11 @@
   ],
   "cases": [
     {
-      "id": "lora",
-      "example": "examples/runtime/lora.py",
+      "id": "chat-template",
+      "example": "examples/chat_template",
       "title": {
-        "zh": "LoRA 推理",
-        "en": "LoRA inference"
+        "zh": "对话模板",
+        "en": "Chat template"
       },
       "official_paths": [],
       "backends": {
@@ -41,11 +41,200 @@
       }
     },
     {
-      "id": "multimodal-embedding",
-      "example": "examples/runtime/multimodal_embedding.py",
+      "id": "checkpoint-engine",
+      "example": "examples/checkpoint_engine",
       "title": {
-        "zh": "多模态嵌入",
-        "en": "Multimodal embeddings"
+        "zh": "检查点引擎",
+        "en": "Checkpoint engine"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "frontend-language",
+      "example": "examples/frontend_language",
+      "title": {
+        "zh": "前端 DSL",
+        "en": "Frontend language"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "monitoring",
+      "example": "examples/monitoring",
+      "title": {
+        "zh": "监控",
+        "en": "Monitoring"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "profiler",
+      "example": "examples/profiler",
+      "title": {
+        "zh": "性能分析",
+        "en": "Profiler"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "runtime",
+      "example": "examples/runtime",
+      "title": {
+        "zh": "运行时",
+        "en": "Runtime"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "sagemaker",
+      "example": "examples/sagemaker",
+      "title": {
+        "zh": "SageMaker",
+        "en": "SageMaker"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "usage",
+      "example": "examples/usage",
+      "title": {
+        "zh": "量化与用量",
+        "en": "Quantisation and usage"
+      },
+      "official_paths": [],
+      "backends": {
+        "cpu": {
+          "status": "unverified"
+        },
+        "cuda": {
+          "status": "unverified"
+        },
+        "rocm": {
+          "status": "not_applicable",
+          "scope": {
+            "zh": "ROCm 不在本仓范围内",
+            "en": "ROCm is out of scope for this repository"
+          }
+        },
+        "ascend": {
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "watermark",
+      "example": "examples/watermark",
+      "title": {
+        "zh": "水印",
+        "en": "Watermark"
       },
       "official_paths": [],
       "backends": {
