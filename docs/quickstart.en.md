@@ -1,6 +1,6 @@
 # Quickstart
 
-1. Install Jittor `2.0.2` (`46ab3ae961c96ff63f0cc9b0f58155f58bdaafc1`) and enable `jittor.compat` (`JITTOR_TORCH_SHIM=1`);
+1. Install Jittor `2.0.2` (`8fc18f076ab0066c0e9bf980a43b5c397eb1d413`) and enable `jittor.compat` (`JITTOR_TORCH_SHIM=1`);
 2. Check out upstream `https://github.com/sgl-project/sglang` at the pinned commit `160adb6db98d1820256d8df8964f040704f0d21b`;
 3. Confirm the integration with `python examples/minimal.py`, then run the official
    examples inside that checkout as their own documentation says (task list and entry
