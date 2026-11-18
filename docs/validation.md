@@ -28,7 +28,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -41,7 +41,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -54,7 +54,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -67,7 +67,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -80,7 +80,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -93,7 +93,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -106,7 +106,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -119,7 +119,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |
 
@@ -132,6 +132,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 未验证 | 全部配置未验证 |
-| NVIDIA / CUDA | 未验证 | 全部配置未验证 |
+| NVIDIA / CUDA | 阻塞 | 本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 未验证 | 全部配置未验证 |

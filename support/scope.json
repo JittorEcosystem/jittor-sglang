@@ -26,7 +26,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -53,7 +57,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -80,7 +88,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -107,7 +119,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -134,7 +150,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -161,7 +181,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -188,7 +212,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -215,7 +243,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",
@@ -242,7 +274,11 @@
           "status": "unverified"
         },
         "cuda": {
-          "status": "unverified"
+          "status": "blocked",
+          "scope": {
+            "zh": "本 checkout 未安装 sglang 运行时：import sglang 报 ModuleNotFoundError。sglang 依赖 sgl-kernel 编译产物与自身服务进程，示例还需要检出的 sglang 服务端与模型权重，当前环境不具备。",
+            "en": "The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have."
+          }
         },
         "rocm": {
           "status": "not_applicable",

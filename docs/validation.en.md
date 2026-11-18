@@ -28,7 +28,7 @@ Upstream example: [`examples/chat_template`](https://github.com/sgl-project/sgla
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -41,7 +41,7 @@ Upstream example: [`examples/checkpoint_engine`](https://github.com/sgl-project/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -54,7 +54,7 @@ Upstream example: [`examples/frontend_language`](https://github.com/sgl-project/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -67,7 +67,7 @@ Upstream example: [`examples/monitoring`](https://github.com/sgl-project/sglang/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -80,7 +80,7 @@ Upstream example: [`examples/profiler`](https://github.com/sgl-project/sglang/tr
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -93,7 +93,7 @@ Upstream example: [`examples/runtime`](https://github.com/sgl-project/sglang/tre
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -106,7 +106,7 @@ Upstream example: [`examples/sagemaker`](https://github.com/sgl-project/sglang/t
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -119,7 +119,7 @@ Upstream example: [`examples/usage`](https://github.com/sgl-project/sglang/tree/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
 
@@ -132,6 +132,6 @@ Upstream example: [`examples/watermark`](https://github.com/sgl-project/sglang/t
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Unverified | All configurations unverified |
-| NVIDIA / CUDA | Unverified | All configurations unverified |
+| NVIDIA / CUDA | Blocked | The sglang runtime is not installed in this checkout: import sglang raises ModuleNotFoundError. sglang depends on compiled sgl-kernel artifacts and runs as its own server process; the examples additionally require a running sglang server and model weights, which this environment does not have. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Unverified | All configurations unverified |
