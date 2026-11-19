@@ -32,8 +32,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -71,8 +71,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -110,8 +110,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -149,8 +149,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -188,8 +188,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -227,8 +227,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -266,8 +266,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -305,8 +305,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {
@@ -344,8 +344,8 @@
         "cuda": {
           "status": "blocked",
           "scope": {
-            "zh": "官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎",
-            "en": "The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine"
+            "zh": "RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。",
+            "en": "Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights."
           }
         },
         "rocm": {

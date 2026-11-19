@@ -32,7 +32,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -45,7 +45,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -58,7 +58,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -71,7 +71,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -84,7 +84,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -97,7 +97,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -110,7 +110,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -123,7 +123,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
@@ -136,6 +136,6 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
+| NVIDIA / CUDA | 阻塞 | RTX 4090 实测：安装 sglang 0.5.23 后 `import sglang.srt` 首要缺失为 orjson；该发行物的 139 个依赖里包含 flash-attn-4、flashinfer_python[cu13]、nvshmem4py-cu13、humming-kernels、nvidia-cutlass 等 CUDA 内核包，服务端按这些内核与 torch 分布式栈运行，jittor-compat 无法提供。示例还需要运行中的 sglang 服务端与模型权重。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
