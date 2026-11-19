@@ -97,7 +97,7 @@ Upstream example: [`examples/runtime`](https://github.com/sgl-project/sglang/tre
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
+| NVIDIA / CUDA | Blocked | Launching the Qwen2.5-0.5B engine on one RTX 4090 with the pinned Jittor commit stopped at SGLang's NPU presence check. With a diagnostic availability check and an environment without optional TorchAO for this unquantized model, startup reached the missing sgl_kernel dependency. The engine did not reach token generation. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
