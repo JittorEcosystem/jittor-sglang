@@ -32,7 +32,7 @@ Upstream example: [`examples/chat_template`](https://github.com/sgl-project/sgla
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -45,7 +45,7 @@ Upstream example: [`examples/checkpoint_engine`](https://github.com/sgl-project/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -58,7 +58,7 @@ Upstream example: [`examples/frontend_language`](https://github.com/sgl-project/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -71,7 +71,7 @@ Upstream example: [`examples/monitoring`](https://github.com/sgl-project/sglang/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -84,7 +84,7 @@ Upstream example: [`examples/profiler`](https://github.com/sgl-project/sglang/tr
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -97,7 +97,7 @@ Upstream example: [`examples/runtime`](https://github.com/sgl-project/sglang/tre
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -110,7 +110,7 @@ Upstream example: [`examples/sagemaker`](https://github.com/sgl-project/sglang/t
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -123,7 +123,7 @@ Upstream example: [`examples/usage`](https://github.com/sgl-project/sglang/tree/
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 
@@ -136,6 +136,6 @@ Upstream example: [`examples/watermark`](https://github.com/sgl-project/sglang/t
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
+| NVIDIA / CUDA | Blocked | Measured on an RTX 4090: after installing sglang 0.5.23, `import sglang.srt` first misses orjson; the distribution's 139 dependencies include CUDA kernel packages (flash-attn-4, flashinfer_python[cu13], nvshmem4py-cu13, humming-kernels, nvidia-cutlass), and the server runs on that kernel and torch-distributed stack, which jittor-compat cannot provide. The examples additionally need a running sglang server and model weights. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
