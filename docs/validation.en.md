@@ -97,7 +97,7 @@ Upstream example: [`examples/runtime`](https://github.com/sgl-project/sglang/tre
 | Device | Result | Uncovered |
 | --- | --- | --- |
 | CPU | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
-| NVIDIA / CUDA | Blocked | Launching the Qwen2.5-0.5B engine on one RTX 4090 with the pinned Jittor commit stopped at SGLang's NPU presence check. With a diagnostic availability check and an environment without optional TorchAO for this unquantized model, startup reached the missing sgl_kernel dependency. The engine did not reach token generation. |
+| NVIDIA / CUDA | Blocked | Launching the Qwen2.5-0.5B engine on one RTX 4090 with the pinned Jittor commit stopped at SGLang's NPU presence check. With a diagnostic availability check and an environment without optional TorchAO for this unquantized model, startup reached the missing sgl_kernel dependency. The engine did not reach token generation. With the official sglang-kernel 0.4.11 wheel installed in isolation, loading the CUDA extension fails on missing libtorch.so. |
 | AMD / ROCm | Not applicable | ROCm is out of scope for this repository |
 | Ascend | Blocked | The official utils suite passes on Ascend; the example tasks still need a local checkpoint and the full runtime engine |
 

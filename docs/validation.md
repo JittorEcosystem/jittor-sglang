@@ -97,7 +97,7 @@
 | 设备 | 结果 | 未覆盖范围 |
 | --- | --- | --- |
 | CPU | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
-| NVIDIA / CUDA | 阻塞 | 在 RTX 4090 上以固定 Jittor 提交启动 Qwen2.5-0.5B 引擎。SGLang 将存在 torch.npu 误判为 NPU 可用。探测 CUDA 时改用设备可用性查询，并从环境中移除非量化模型不用的可选 TorchAO 后，引擎启动继续到缺少 sgl_kernel。未生成 token。 |
+| NVIDIA / CUDA | 阻塞 | 在 RTX 4090 上以固定 Jittor 提交启动 Qwen2.5-0.5B 引擎。SGLang 将存在 torch.npu 误判为 NPU 可用。探测 CUDA 时改用设备可用性查询，并从环境中移除非量化模型不用的可选 TorchAO 后，引擎启动继续到缺少 sgl_kernel。未生成 token。 在独立环境中加入官方 sglang-kernel 0.4.11 wheel 后，CUDA 扩展加载因缺少 libtorch.so 失败。 |
 | AMD / ROCm | 不适用 | ROCm 不在本仓范围内 |
 | Ascend | 阻塞 | 官方 utils 套件已在 Ascend 上通过；示例任务仍需要本地 checkpoint 与完整运行时引擎 |
 
