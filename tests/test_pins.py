@@ -1,6 +1,12 @@
-"""The pin lives twice; the two copies have to agree."""
+"""The declared, installed and reported framework pins must agree."""
 
+from pathlib import Path
 import unittest
+
+try:
+    import tomllib
+except ModuleNotFoundError:  # Python 3.10 uses pytest's tomli dependency.
+    import tomli as tomllib
 
 import jittor_sglang as pkg
 
@@ -15,6 +21,24 @@ class TestPins(unittest.TestCase):
         self.assertEqual(data["upstream"]["package"], pkg.pins.UPSTREAM_PACKAGE)
         self.assertEqual(data["upstream"]["version"], pkg.pins.UPSTREAM_VERSION)
         self.assertEqual(data["upstream"]["commit"], pkg.pins.UPSTREAM_COMMIT)
+
+    def test_packaging_dependencies_match_the_framework_pin(self):
+        pyproject = Path(__file__).resolve().parents[1] / "pyproject.toml"
+        with pyproject.open("rb") as stream:
+            dependencies = tomllib.load(stream)["project"]["dependencies"]
+
+        framework = pkg.compatibility()["framework_source"]
+        repository = framework["upstream_repository"].removeprefix("https://github.com/")
+        archive = f"https://codeload.github.com/{repository}/tar.gz/{framework['commit']}"
+        framework_dependencies = [
+            dependency
+            for dependency in dependencies
+            if dependency.partition(" @ ")[0] in {"jittor", "jittor-compat"}
+        ]
+        self.assertCountEqual(framework_dependencies, [
+            f"jittor @ {archive}",
+            f"jittor-compat @ {archive}#subdirectory=compat",
+        ])
 
     def test_commits_are_full_shas(self):
         for commit in (pkg.pins.FRAMEWORK_COMMIT, pkg.pins.UPSTREAM_COMMIT):
